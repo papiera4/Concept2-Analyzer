@@ -32,16 +32,6 @@ LLM_BASE_URL=https://api.openai.com/v1
 LLM_MODEL=gpt-4o-mini
 ```
 
-Any **OpenAI-compatible** `/chat/completions` endpoint works:
-
-| Provider     | LLM_BASE_URL                      | example LLM_MODEL          |
-|--------------|-----------------------------------|----------------------------|
-| OpenAI       | https://api.openai.com/v1         | gpt-4o-mini                |
-| DeepSeek     | https://api.deepseek.com/v1       | deepseek-chat              |
-| Moonshot     | https://api.moonshot.cn/v1        | moonshot-v1-8k             |
-| OpenRouter   | https://openrouter.ai/api/v1      | anthropic/claude-sonnet-4  |
-| Local ollama | http://localhost:11434/v1         | qwen2.5                    |
-
 Install python-dotenv for the canonical loader (`pip install python-dotenv`).
 Without it, the script parses `.env` with a built-in mini-parser, so it still works.
 
